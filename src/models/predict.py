@@ -46,6 +46,8 @@ def predict_risk(features: dict) -> dict:
     model, metadata = load_model()
     threshold = metadata["threshold"]
 
+    logger.info(f"DEBUG predict_risk received: avg_errors={features.get('avg_errors')}, total_errors={features.get('total_errors')}, icao={features.get('icao_english_level')}")
+
     # Build DataFrame in the exact column order the model expects
     input_df = pd.DataFrame([features])[FEATURE_COLUMNS]
 
