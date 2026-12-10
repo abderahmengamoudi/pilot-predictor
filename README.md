@@ -4,7 +4,7 @@
 
 ### An early-warning system that predicts which pilot students are at risk of failing their final checkpoint, *before* it happens.
 
-[![Tests](https://github.com/YOUR_USERNAME/pilot-predictor/actions/workflows/tests.yml/badge.svg)](https://github.com/YOUR_USERNAME/pilot-predictor/actions/workflows/tests.yml)
+[![Tests](https://github.com/abderahmengamoudi/pilot-predictor/actions/workflows/tests.yml/badge.svg)](https://github.com/abderahmengamoudi/pilot-predictor/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.12+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![React](https://img.shields.io/badge/react-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
@@ -311,7 +311,7 @@ A GitHub Actions workflow runs on every push to `main` with two jobs:
 - **`test`**: installs dependencies, generates data, trains the model, runs all 35 tests, and verifies **ROC-AUC > 0.90** as a regression guard
 - **`docker-build`**: builds both Docker images to verify the project is deployable
 
-Both jobs currently pass. See the [Actions tab](https://github.com/YOUR_USERNAME/pilot-predictor/actions) for live status.
+Both jobs currently pass. See the [Actions tab](https://github.com/abderahmengamoudi/pilot-predictor/actions) for live status.
 
 ---
 
@@ -367,9 +367,9 @@ The generator embeds a realistic early-warning signal: students who fail Checkpo
 
 **Abderahmen Gamoudi**
 Engineering Intern (1st → 2nd year, Data Science cycle) · 4DAS_I2
-Summer 2026 internship at **Université de Pilote de Ligne** (Tunisia) 🇹🇳
+Summer 2026 internship at **Airline Flight Academy** (Tunisia) 🇹🇳
 
-[![GitHub](https://img.shields.io/badge/GitHub-YOUR_USERNAME-181717?logo=github)](https://github.com/abderahmengamoudi)
+[![GitHub](https://img.shields.io/badge/GitHub-abderahmengamoudi-181717?logo=github)](https://github.com/abderahmengamoudi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/abderrahmen-gammoudi/)
 
 This project was built as a 1st→2nd year internship project and demonstrates:
