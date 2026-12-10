@@ -27,3 +27,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: docker build -t pilot-api:latest -f Dockerfile .
       - run: docker build -t pilot-frontend:latest ./frontend
+# touch
